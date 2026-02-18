@@ -1,0 +1,5 @@
+test: 3.0.0
+info:
+  title: "OWNED BY RAM"
+  description: "XSS TEST"
+paths: {}
